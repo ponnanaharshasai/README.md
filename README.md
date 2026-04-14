@@ -7,7 +7,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF2222&center=true&vCenter=true&width=750&lines=%5B+INITIALIZING+SYSTEM...+%5D;%5B+ACCESS+GRANTED+%5D;Hello%2C+World!+I'm+Ponnana+Dillibabu+(Harsha+Sai);Cybersecurity+Student+%7C+Ethical+Hacker;Django+Developer+%7C+Linux+Enthusiast;Future+SOC+Analyst+%2F+Pentester;%22The+quieter+you+become%2C+the+more+you+can+hear.%22)](https://git.io/typing-svg)
 
 <!-- Marquee Banner -->
-<img src="https://raw.githubusercontent.com/trinib/trinib/a5f17399d881c5651a89bfe4a621893f5ffe85ca/images/marquee.svg" width="100%"/>
+<img src="![Kali Linux _ Penetration Testing and Ethical Hacking Linux Distribution](https://github.com/user-attachments/assets/50b3f17d-9212-4b81-a3fe-1eadf324d4f5)
+" width="100%"/>
 
 </div>
 
