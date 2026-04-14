@@ -137,22 +137,6 @@
 
 </div>
 
----
-
-## 📊 `./stats --github`
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=HarshaSai-Developer&show_icons=true&theme=chartreuse-dark&bg_color=0d0d0d&border_color=00ff41&icon_color=00ff41&title_color=00ff41&text_color=ffffff&hide_border=false"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshaSai-Developer&layout=compact&theme=chartreuse-dark&bg_color=0d0d0d&border_color=00ff41&title_color=00ff41&text_color=ffffff"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=HarshaSai-Developer&theme=matrix&background=0D0D0D&border=00FF41&ring=00FF41&fire=FF6B00&currStreakLabel=00FF41&sideLabels=00FF41&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF)](https://git.io/streak-stats)
-
-</div>
 
 ---
 
