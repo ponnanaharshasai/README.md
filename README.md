@@ -127,55 +127,6 @@
 
 [+] Mission status: ACTIVE ⚡
 ```
-
-<div align="center">
-
-![Progress](https://img.shields.io/badge/Django-Improving-ffffff?style=flat-square&logo=django&logoColor=black&labelColor=0d0d0d)
-![Progress](https://img.shields.io/badge/Linux-Intermediate-cc0000?style=flat-square&logo=linux&logoColor=white&labelColor=0d0d0d)
-![Progress](https://img.shields.io/badge/Ethical_Hacking-Learning-cc0000?style=flat-square&logo=kali-linux&logoColor=white&labelColor=0d0d0d)
-![Progress](https://img.shields.io/badge/Network_Security-Exploring-ffffff?style=flat-square&logo=cisco&logoColor=black&labelColor=0d0d0d)
-
-</div>
-
----
-
-## 📊 `./stats --github`
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=HarshaSai-Developer&show_icons=true&theme=blood&bg_color=0d0d0d&border_color=cc0000&icon_color=ff4444&title_color=ff4444&text_color=ffffff&hide_border=false"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshaSai-Developer&layout=compact&theme=blood&bg_color=0d0d0d&border_color=cc0000&title_color=ff4444&text_color=ffffff"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=HarshaSai-Developer&theme=blood&background=0D0D0D&border=cc0000&ring=cc0000&fire=ff4444&currStreakLabel=ffffff&sideLabels=ffffff&dates=aaaaaa&currStreakNum=ffffff&sideNums=ffffff)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🐍 `./contribution_map --animate`
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/HarshaSai-Developer/HarshaSai-Developer/output/github-contribution-grid-snake-dark.svg)
-
-> ⚠️ *To activate the snake: Go to your repo → Actions → Enable the snake workflow*
-
-</div>
-
----
-
-## 🏆 `./achievements --display`
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=HarshaSai-Developer&theme=onestar&no-bg=true&margin-w=10&margin-h=10&row=1)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
 ---
 
 ## 🌐 `./connect --all`
